@@ -1,0 +1,56 @@
+# 🐍 Arquivos Python
+*.py[cod]
+__pycache__/
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# 📦 Ambientes virtuais
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# 🧪 Testes e cobertura
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# ⚙️ Arquivos de configuração e credenciais
+*.env
+*.ini
+*.cfg
+*.DS_Store
+
+# 🗃️ Banco de dados SQLite
+*.sqlite3
+
+# 📁 Arquivos estáticos e mídia
+/staticfiles/
+/media/
+
+# 🧠 Migrations (ignora arquivos gerados automaticamente)
+**/migrations/*.pyc
+**/migrations/__pycache__/
+**/migrations/*.py
+
+# 🛠️ IDEs e ferramentas
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# 🚀 Arquivos temporários e logs
+*.log
+*.tmp
+*.bak
+*.pid
